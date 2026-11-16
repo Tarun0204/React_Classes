@@ -1,4 +1,5 @@
 import {useState, useEffect} from 'react'
+import { Link } from 'react-router-dom';
 
 const UseEffect = () => {
     const [courses, setCourses] = useState([]);
@@ -18,6 +19,7 @@ const UseEffect = () => {
   return (
     <div>
         <h1>UseEffect</h1>
+        <Link to="/courses/:id">
         <ul>
             {courses.map((course) => (
                 <li key={course.id}>{course.name}
@@ -25,6 +27,7 @@ const UseEffect = () => {
                 </li>
             ))}
         </ul>
+        </Link>
     </div>
   )
 }
